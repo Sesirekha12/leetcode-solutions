@@ -7,8 +7,13 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0001-two-sum) |
+| [1929-concatenation-of-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0001-two-sum) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
