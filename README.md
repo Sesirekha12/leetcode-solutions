@@ -13,8 +13,17 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0013-roman-to-integer) |
 ## Simulation
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0013-roman-to-integer) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
