@@ -7,6 +7,7 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [1470-shuffle-the-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -27,4 +28,12 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0013-roman-to-integer) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
