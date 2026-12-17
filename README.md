@@ -9,6 +9,7 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 | [0001-two-sum](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0169-majority-element](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0169-majority-element) |
+| [0283-move-zeroes](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [1470-shuffle-the-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -34,6 +35,7 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0283-move-zeroes](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
