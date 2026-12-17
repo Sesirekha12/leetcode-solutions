@@ -8,6 +8,7 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 | ------- |
 | [0001-two-sum](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0169-majority-element](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0169-majority-element) |
 | [1470-shuffle-the-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Sesirekha12/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -15,6 +16,7 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 | ------- |
 | [0001-two-sum](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0169-majority-element) |
 ## Simulation
 |  |
 | ------- |
@@ -36,4 +38,20 @@ My Java LeetCode solutions, problem-solving approaches and coding progress.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sesirekha12/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
